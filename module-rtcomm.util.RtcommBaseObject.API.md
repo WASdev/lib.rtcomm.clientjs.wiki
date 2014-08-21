@@ -22,7 +22,7 @@ RtcommBaseObject
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/util/RtcommBaseObject.js">util/RtcommBaseObject.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/util/RtcommBaseObject.js#L5">lineno 5</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/util/RtcommBaseObject.js#L20">lineno 20</a>
 </li>
 </ul></dd>
 </dl>
@@ -43,7 +43,7 @@ RtcommBaseObject
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/util/RtcommBaseObject.js">util/RtcommBaseObject.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/util/RtcommBaseObject.js#L64">lineno 64</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/util/RtcommBaseObject.js#L79">lineno 79</a>
 </li>
 </ul></dd>
 </dl>
@@ -61,7 +61,7 @@ RtcommBaseObject
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/util/RtcommBaseObject.js">util/RtcommBaseObject.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/util/RtcommBaseObject.js#L52">lineno 52</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/util/RtcommBaseObject.js#L67">lineno 67</a>
 </li>
 </ul></dd>
 </dl>

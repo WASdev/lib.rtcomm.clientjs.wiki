@@ -28,7 +28,7 @@ See the example under <code>createRtcommNode</code></p>
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L17">lineno 17</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L31">lineno 31</a>
 </li>
 </ul></dd>
 </dl>
@@ -78,7 +78,7 @@ the right connection</p>
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L327">lineno 327</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L341">lineno 341</a>
 </li>
 </ul></dd>
 </dl>
@@ -122,7 +122,7 @@ These should be handled through onEvent</p>
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L298">lineno 298</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L312">lineno 312</a>
 </li>
 </ul></dd>
 </dl>
@@ -146,7 +146,7 @@ We should decouple this...</p>
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L243">lineno 243</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L257">lineno 257</a>
 </li>
 </ul></dd>
 </dl>
@@ -164,7 +164,7 @@ We should decouple this...</p>
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L182">lineno 182</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L196">lineno 196</a>
 </li>
 </ul></dd>
 </dl>
@@ -182,7 +182,7 @@ We should decouple this...</p>
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L349">lineno 349</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L363">lineno 363</a>
 </li>
 </ul></dd>
 </dl>
@@ -206,7 +206,7 @@ only be one context + audio/video/data combination.</p>
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L416">lineno 416</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L430">lineno 430</a>
 </li>
 </ul></dd>
 </dl>
@@ -234,7 +234,7 @@ rtcommNode.setAppContext("newcontext");
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L372">lineno 372</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L386">lineno 386</a>
 </li>
 </ul></dd>
 </dl>
@@ -256,7 +256,7 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L396">lineno 396</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L410">lineno 410</a>
 </li>
 </ul></dd>
 </dl>
@@ -297,7 +297,7 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L441">lineno 441</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L455">lineno 455</a>
 </li>
 </ul></dd>
 </dl>
@@ -338,7 +338,7 @@ Error Object does not have a src attribute
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L461">lineno 461</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L475">lineno 475</a>
 </li>
 </ul></dd>
 </dl>
@@ -360,7 +360,7 @@ Error Object does not have a src attribute
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L419">lineno 419</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L433">lineno 433</a>
 </li>
 </ul></dd>
 </dl>
@@ -378,7 +378,7 @@ Error Object does not have a src attribute
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L384">lineno 384</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L398">lineno 398</a>
 </li>
 </ul></dd>
 </dl>
@@ -400,7 +400,7 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L82">lineno 82</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L96">lineno 96</a>
 </li>
 </ul></dd>
 </dl>
@@ -418,7 +418,7 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L423">lineno 423</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L437">lineno 437</a>
 </li>
 </ul></dd>
 </dl>
@@ -457,7 +457,7 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L105">lineno 105</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L119">lineno 119</a>
 </li>
 </ul></dd>
 </dl>
@@ -493,7 +493,7 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L112">lineno 112</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L126">lineno 126</a>
 </li>
 </ul></dd>
 </dl>
@@ -529,7 +529,7 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L130">lineno 130</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L144">lineno 144</a>
 </li>
 </ul></dd>
 </dl>
@@ -565,7 +565,7 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L136">lineno 136</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L150">lineno 150</a>
 </li>
 </ul></dd>
 </dl>
@@ -601,7 +601,7 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L118">lineno 118</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L132">lineno 132</a>
 </li>
 </ul></dd>
 </dl>
@@ -637,7 +637,7 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L124">lineno 124</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L138">lineno 138</a>
 </li>
 </ul></dd>
 </dl>

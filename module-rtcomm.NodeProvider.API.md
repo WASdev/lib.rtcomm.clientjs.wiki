@@ -27,7 +27,7 @@ See the example in <a href="module-rtcomm.NodeProvider.html#init"><code>NodeProv
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js">NodeProvider.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L17">lineno 17</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L32">lineno 32</a>
 </li>
 </ul></dd>
 </dl>
@@ -52,7 +52,7 @@ See the example in <a href="module-rtcomm.NodeProvider.html#init"><code>NodeProv
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js">NodeProvider.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L54">lineno 54</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L69">lineno 69</a>
 </li>
 </ul></dd>
 </dl>
@@ -97,7 +97,7 @@ RTCPeerConnection where to send that stream in the User Interface.</p>
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js">NodeProvider.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L260">lineno 260</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L275">lineno 275</a>
 </li>
 </ul></dd>
 </dl>
@@ -195,7 +195,7 @@ This method is required to be called prior to doing anything else.</p>
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js">NodeProvider.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L102">lineno 102</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L117">lineno 117</a>
 </li>
 </ul></dd>
 </dl>
@@ -267,7 +267,7 @@ console.error('init failed: ', error);
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js">NodeProvider.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L339">lineno 339</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L354">lineno 354</a>
 </li>
 </ul></dd>
 </dl>
@@ -320,7 +320,7 @@ inbound requests.</p>
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js">NodeProvider.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L308">lineno 308</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L323">lineno 323</a>
 </li>
 </ul></dd>
 </dl>
@@ -338,7 +338,7 @@ inbound requests.</p>
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js">NodeProvider.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L327">lineno 327</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L342">lineno 342</a>
 </li>
 </ul></dd>
 </dl>
@@ -467,7 +467,7 @@ false
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js">NodeProvider.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L56">lineno 56</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L71">lineno 71</a>
 </li>
 </ul></dd>
 </dl>
@@ -555,7 +555,7 @@ true
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js">NodeProvider.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L229">lineno 229</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L244">lineno 244</a>
 </li>
 </ul></dd>
 </dl>
@@ -594,7 +594,7 @@ true
 <li>
 <a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js">NodeProvider.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L46">lineno 46</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/NodeProvider.js#L61">lineno 61</a>
 </li>
 </ul></dd>
 </dl>
