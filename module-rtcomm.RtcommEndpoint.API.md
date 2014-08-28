@@ -1,34 +1,34 @@
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
-<h1 class="page-title">Class: RtcommNode</h1>
+<h1 class="page-title">Class: RtcommEndpoint</h1>
 <section>
 <header>
 <h2>
-RtcommNode
+RtcommEndpoint
 </h2>
 </header>
 <article>
 <div class="container-overview">
 <dt>
-<h4 class="name" id="RtcommNode"><span class="type-signature"></span>new RtcommNode<span class="signature">()</span><span class="type-signature"></span></h4>
+<h4 class="name" id="RtcommEndpoint"><span class="type-signature"></span>new RtcommEndpoint<span class="signature">()</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
-<p>This object can only be created with the <code>createRtcommNode</code> function.
+<p>This object can only be created with the <code>createRtcommEndpoint</code> function.
 </p><p>
-The rtcommNode object provides an interface for the UI Developer to attach Video and Audio input/output.
+The rtcommEndpoint object provides an interface for the UI Developer to attach Video and Audio input/output.
 Essentially mapping a broadcast stream(a MediaStream that is intended to be sent) to a RTCPeerConnection output
 stream.   When an inbound stream is added to a RTCPeerConnection, then this also informs the RTCPeerConnection
 where to send that stream in the User Interface.<br> </p><p>
-See the example under <code>createRtcommNode</code></p>
+See the example under <code>createRtcommEndpoint</code></p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L31">lineno 31</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L31">lineno 31</a>
 </li>
 </ul></dd>
 </dl>
@@ -76,9 +76,9 @@ the right connection</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L341">lineno 341</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L341">lineno 341</a>
 </li>
 </ul></dd>
 </dl>
@@ -120,9 +120,9 @@ These should be handled through onEvent</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L312">lineno 312</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L312">lineno 312</a>
 </li>
 </ul></dd>
 </dl>
@@ -144,9 +144,9 @@ We should decouple this...</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L257">lineno 257</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L257">lineno 257</a>
 </li>
 </ul></dd>
 </dl>
@@ -156,15 +156,15 @@ We should decouple this...</p>
 </dt>
 <dd>
 <div class="description">
-<p>Destroy this node.  Cleans up everything and disconnects any and all connections</p>
+<p>Destroy this endpoint.  Cleans up everything and disconnects any and all connections</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L196">lineno 196</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L196">lineno 196</a>
 </li>
 </ul></dd>
 </dl>
@@ -180,9 +180,9 @@ We should decouple this...</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L363">lineno 363</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L363">lineno 363</a>
 </li>
 </ul></dd>
 </dl>
@@ -196,7 +196,7 @@ Error Could not find connection to hangup
 </dt>
 <dd>
 <div class="description">
-<p>context of the node instance.  This is used to match nodes on endpoints so that each endpoint
+<p>context of the endpoint instance.  This is used to match nodes on endpoints so that each endpoint
 should have a node with the same context in order to communicate with each other. There can
 only be one context + audio/video/data combination.</p>
 </div>
@@ -204,9 +204,9 @@ only be one context + audio/video/data combination.</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L430">lineno 430</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L430">lineno 430</a>
 </li>
 </ul></dd>
 </dl>
@@ -215,26 +215,22 @@ only be one context + audio/video/data combination.</p>
 Error Context already exists
 </div>
 <h5>Example</h5>
-<pre class="prettyprint"><code> // get the context
-var context = rtcommNode.getAppContext();
-// set the context
-rtcommNode.setAppContext("newcontext");
-</code></pre>
+<pre class="prettyprint"><code> // get the context var context = rtcommEndpoint.getAppContext(); // set the context rtcommEndpoint.setAppContext("newcontext");  </code></pre>
 </dd>
 <dt>
 <h4 class="name" id="getAudio"><span class="type-signature"></span>getAudio<span class="signature">()</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
-<p>Whether audio is enabled or not in the RtcommNode.</p>
+<p>Whether audio is enabled or not in the RtcommEndpoint.</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L386">lineno 386</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L386">lineno 386</a>
 </li>
 </ul></dd>
 </dl>
@@ -248,15 +244,15 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 </dt>
 <dd>
 <div class="description">
-<p>Whether data is enabled or not in the RtcommNode.</p>
+<p>Whether data is enabled or not in the RtcommEndpoint.</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L410">lineno 410</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L410">lineno 410</a>
 </li>
 </ul></dd>
 </dl>
@@ -270,7 +266,7 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 </dt>
 <dd>
 <div class="description">
-<p>DOM node to link the RtcommNode inbound media stream to.</p>
+<p>DOM node to link the RtcommEndpoint inbound media stream to.</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -287,7 +283,7 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <td class="type">
 <span class="param-type">Object</span>
 </td>
-<td class="description last"><p>DOM Node with 'src' attribute like a 'video' node.</p></td>
+<td class="description last"><p>DOM Endpoint with 'src' attribute like a 'video' node.</p></td>
 </tr>
 </tbody>
 </table>
@@ -295,9 +291,9 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L455">lineno 455</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L455">lineno 455</a>
 </li>
 </ul></dd>
 </dl>
@@ -311,7 +307,7 @@ Error Object does not have a src attribute
 </dt>
 <dd>
 <div class="description">
-<p>DOM Node to link outbound media stream to.</p>
+<p>DOM Endpoint to link outbound media stream to.</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -328,7 +324,7 @@ Error Object does not have a src attribute
 <td class="type">
 <span class="param-type">Object</span>
 </td>
-<td class="description last"><p>DOM Node with 'src' attribute like a 'video' node.</p></td>
+<td class="description last"><p>DOM Endpoint with 'src' attribute like a 'video' node.</p></td>
 </tr>
 </tbody>
 </table>
@@ -336,9 +332,9 @@ Error Object does not have a src attribute
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L475">lineno 475</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L475">lineno 475</a>
 </li>
 </ul></dd>
 </dl>
@@ -352,15 +348,15 @@ Error Object does not have a src attribute
 </dt>
 <dd>
 <div class="description">
-<p>Return userid associated with this RtcommNode</p>
+<p>Return userid associated with this RtcommEndpoint</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L433">lineno 433</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L433">lineno 433</a>
 </li>
 </ul></dd>
 </dl>
@@ -370,15 +366,15 @@ Error Object does not have a src attribute
 </dt>
 <dd>
 <div class="description">
-<p>Whether Video is enabled or not in the RtcommNode.</p>
+<p>Whether Video is enabled or not in the RtcommEndpoint.</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L398">lineno 398</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L398">lineno 398</a>
 </li>
 </ul></dd>
 </dl>
@@ -398,9 +394,9 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L96">lineno 96</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L96">lineno 96</a>
 </li>
 </ul></dd>
 </dl>
@@ -410,15 +406,15 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 </dt>
 <dd>
 <div class="description">
-<p>RtcommNode is ready to initiate a connection</p>
+<p>RtcommEndpoint is ready to initiate a connection</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L437">lineno 437</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L437">lineno 437</a>
 </li>
 </ul></dd>
 </dl>
@@ -455,9 +451,9 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L119">lineno 119</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L119">lineno 119</a>
 </li>
 </ul></dd>
 </dl>
@@ -491,9 +487,9 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L126">lineno 126</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L126">lineno 126</a>
 </li>
 </ul></dd>
 </dl>
@@ -527,9 +523,9 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L144">lineno 144</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L144">lineno 144</a>
 </li>
 </ul></dd>
 </dl>
@@ -563,9 +559,9 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L150">lineno 150</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L150">lineno 150</a>
 </li>
 </ul></dd>
 </dl>
@@ -599,9 +595,9 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L132">lineno 132</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L132">lineno 132</a>
 </li>
 </ul></dd>
 </dl>
@@ -635,9 +631,9 @@ Error Resulting Audio/Video/Data combination already exists for the context.
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js">RtcommNode.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js">RtcommEndpoint.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommNode.js#L138">lineno 138</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/RtcommEndpoint.js#L138">lineno 138</a>
 </li>
 </ul></dd>
 </dl>
