@@ -1,5 +1,5 @@
 #### Liberty
-- [[August/September Beta|wlp-2014.8.0.0.md]]
+- [[August/September Beta|wlp-2014.8.0.0]]
 
 
 <!-- START wicked generated API -- please keep comment here to allow auto update -->
