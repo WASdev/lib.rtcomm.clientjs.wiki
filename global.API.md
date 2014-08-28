@@ -17,24 +17,25 @@
 <h4 class="name" id="logging"><span class="type-signature"></span>logging<span class="type-signature"></span></h4>
 </dt>
 <dd>
-<dl class="details">
-<dt class="tag-license">License:</dt>
-<dd class="tag-license"><ul class="dummy"><li>Copyright 2014 IBM Corp.
-Licensed under the Apache License, Version 2.0 (the "License");
+<div class="description">
+<p>Copyright 2014 IBM Corp.</p>
+<p>Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
 you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-http://www.apache.org/licenses/LICENSE-2.0
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
+You may obtain a copy of the License at</p>
+<p>http://www.apache.org/licenses/LICENSE-2.0</p>
+<p>Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
-limitations under the License.</li></ul></dd>
+limitations under the License.</p>
+</div>
+<dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/ModuleGlobal.js">ModuleGlobal.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/ModuleGlobals.js">ModuleGlobals.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/ModuleGlobal.js#L19">lineno 19</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/ModuleGlobals.js#L18">lineno 18</a>
 </li>
 </ul></dd>
 </dl>
@@ -43,24 +44,25 @@ limitations under the License.</li></ul></dd>
 <h4 class="name" id="logging"><span class="type-signature"></span>logging<span class="type-signature"></span></h4>
 </dt>
 <dd>
-<dl class="details">
-<dt class="tag-license">License:</dt>
-<dd class="tag-license"><ul class="dummy"><li>Copyright 2014 IBM Corp.
-Licensed under the Apache License, Version 2.0 (the "License");
+<div class="description">
+<p>Copyright 2014 IBM Corp.</p>
+<p>Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
 you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-http://www.apache.org/licenses/LICENSE-2.0
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
+You may obtain a copy of the License at</p>
+<p>http://www.apache.org/licenses/LICENSE-2.0</p>
+<p>Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
-limitations under the License.</li></ul></dd>
+limitations under the License.</p>
+</div>
+<dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/connection/ModuleGlobal.js">connection/ModuleGlobal.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/connection/ModuleGlobals.js">connection/ModuleGlobals.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/connection/ModuleGlobal.js#L18">lineno 18</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/connection/ModuleGlobals.js#L18">lineno 18</a>
 </li>
 </ul></dd>
 </dl>
@@ -69,18 +71,19 @@ limitations under the License.</li></ul></dd>
 <h4 class="name" id="WebRTCConnection"><span class="type-signature"></span>WebRTCConnection<span class="type-signature"></span></h4>
 </dt>
 <dd>
-<dl class="details">
-<dt class="tag-license">License:</dt>
-<dd class="tag-license"><ul class="dummy"><li>Copyright 2014 IBM Corp.
-Licensed under the Apache License, Version 2.0 (the "License");
+<div class="description">
+<p>Copyright 2014 IBM Corp.</p>
+<p>Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
 you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-http://www.apache.org/licenses/LICENSE-2.0
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
+You may obtain a copy of the License at</p>
+<p>http://www.apache.org/licenses/LICENSE-2.0</p>
+<p>Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
-limitations under the License.</li></ul></dd>
+limitations under the License.</p>
+</div>
+<dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
@@ -152,18 +155,19 @@ not CONSTANT (not all caps)</p>
 <h4 class="name" id="Log"><span class="type-signature"></span>Log<span class="signature">()</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
-<dl class="details">
-<dt class="tag-license">License:</dt>
-<dd class="tag-license"><ul class="dummy"><li>Copyright 2014 IBM Corp.
-Licensed under the Apache License, Version 2.0 (the "License");
+<div class="description">
+<p>Copyright 2014 IBM Corp.</p>
+<p>Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
 you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-http://www.apache.org/licenses/LICENSE-2.0
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
+You may obtain a copy of the License at</p>
+<p>http://www.apache.org/licenses/LICENSE-2.0</p>
+<p>Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
-limitations under the License.</li></ul></dd>
+limitations under the License.</p>
+</div>
+<dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
@@ -178,18 +182,19 @@ limitations under the License.</li></ul></dd>
 <h4 class="name" id="RtcommEvent"><span class="type-signature"></span>RtcommEvent<span class="signature">()</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
-<dl class="details">
-<dt class="tag-license">License:</dt>
-<dd class="tag-license"><ul class="dummy"><li>Copyright 2014 IBM Corp.
-Licensed under the Apache License, Version 2.0 (the "License");
+<div class="description">
+<p>Copyright 2014 IBM Corp.</p>
+<p>Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
 you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-http://www.apache.org/licenses/LICENSE-2.0
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
+You may obtain a copy of the License at</p>
+<p>http://www.apache.org/licenses/LICENSE-2.0</p>
+<p>Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
-limitations under the License.</li></ul></dd>
+limitations under the License.</p>
+</div>
+<dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
