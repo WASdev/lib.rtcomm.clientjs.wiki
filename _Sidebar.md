@@ -7,9 +7,9 @@
 
 #### API
 
-- [[global|global.API]]
 - [[module-rtcomm.EndpointProvider|module-rtcomm.EndpointProvider.API]]
 - [[module-rtcomm.RtcommEndpoint|module-rtcomm.RtcommEndpoint.API]]
+- [[module-rtcomm|module-rtcomm.API]]
 - [[module-rtcomm.util.RtcommBaseObject|module-rtcomm.util.RtcommBaseObject.API]]
 
 <!-- END wicked generated API -- please keep comment here to allow auto update -->

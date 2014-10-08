@@ -4,15 +4,16 @@
 <section>
 <header>
 <h2>
+<span class="ancestors"><a href="module-rtcomm.html">rtcomm</a>.</span>
 EndpointProvider
 </h2>
 <div class="class-description"><p>Provides Services to register a user and create RtcommEndpoints</p>
 <p></p><p>
 This programming interface lets a JavaScript client application use a <a href="module-rtcomm.RtcommEndpoint.html"><code>Real Time Communication Endpoint</code></a>
 to implement WebRTC simply. When <a href="module-rtcomm.EndpointProvider.html"><code>instantiated</code></a> &amp; <code>initialized</code> the
-RtcommEndpointProvider connects to the defined MQTT Server and subscribes to a unique topic that is used to receive inbound communication.   </p>
+EndpointProvider connects to the defined MQTT Server and subscribes to a unique topic that is used to receive inbound communication.</p>
 <p></p><p>
-See the example in <a href="module-rtcomm.EndpointProvider.html#init"><code>EndpointProvider.init()</code></a></p>
+See the example in <code>EndpointProvider.init()</code></p>
 <p></p></div>
 </header>
 <article>
@@ -25,9 +26,9 @@ See the example in <a href="module-rtcomm.EndpointProvider.html#init"><code>Endp
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js">EndpointProvider.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js#L32">lineno 32</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2393">lineno 2393</a>
 </li>
 </ul></dd>
 </dl>
@@ -40,19 +41,79 @@ See the example in <a href="module-rtcomm.EndpointProvider.html#init"><code>Endp
 <h3 class="subsection-title">Members</h3>
 <dl>
 <dt>
-<h4 class="name" id="services"><span class="type-signature"></span>services<span class="type-signature"></span></h4>
+<h4 class="name" id="config"><span class="type-signature"></span>config<span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
-<p>services supported by the EndpointConnection, populated in init()</p>
+<p>Store the configuration for the object, provided during the init()</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js">EndpointProvider.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js#L69">lineno 69</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2407">lineno 2407</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="getLogLevel"><span class="type-signature"></span>getLogLevel<span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Return  LogLevel</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
+<span>, </span>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2873">lineno 2873</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="ready"><span class="type-signature"></span>ready<span class="type-signature"> :boolean</span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>State of the EndpointProvider</p>
+</div>
+<h5>Type:</h5>
+<ul>
+<li>
+<span class="param-type">boolean</span>
+</li>
+</ul>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
+<span>, </span>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2422">lineno 2422</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="setLogLevel"><span class="type-signature"></span>setLogLevel<span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Set LogLevel</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
+<span>, </span>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2869">lineno 2869</a>
 </li>
 </ul></dd>
 </dl>
@@ -61,81 +122,104 @@ See the example in <a href="module-rtcomm.EndpointProvider.html#init"><code>Endp
 <h3 class="subsection-title">Methods</h3>
 <dl>
 <dt>
-<h4 class="name" id="createRtcommEndpoint"><span class="type-signature"></span>createRtcommEndpoint<span class="signature">(endpointConfig)</span><span class="type-signature"> &rarr; {<a href="module-rtcomm.RtcommEndpoint.html">module:rtcomm.RtcommEndpoint</a>|RtcommEndpoint}</span></h4>
+<h4 class="name" id="endpoints"><span class="type-signature"></span>endpoints<span class="signature">()</span><span class="type-signature"> &rarr; {Array}</span></h4>
 </dt>
 <dd>
 <div class="description">
-<p>createRtcommEndpoint - Factory method that returns a RtcommEndpoint object to be used
-by a UI component.  </p>
-<p> The rtcommEndpoint object provides an interface for the UI Developer to attach Video and Audio input/output.
-Essentially mapping a broadcast stream(a MediaStream that is intended to be sent) to a RTCPeerConnection output
-stream.   When an inbound stream is added to a RTCPeerConnection, then the RtcommEndpoint object also informs the
-RTCPeerConnection where to send that stream in the User Interface.</p>
+<p>available endpoints</p>
 </div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>endpointConfig</code></td>
-<td class="type">
-<span class="param-type"><a href="module-rtcomm.EndpointProvider.html#EndpointConfig">module:rtcomm.EndpointProvider~EndpointConfig</a></span>
-</td>
-<td class="description last"><p>Configuration to initialize endpoint with.</p></td>
-</tr>
-</tbody>
-</table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js">EndpointProvider.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js#L275">lineno 275</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2877">lineno 2877</a>
 </li>
 </ul></dd>
 </dl>
-<h5>Throws:</h5>
-<div class="param-desc">
-Error
-</div>
 <h5>Returns:</h5>
 <div class="param-desc">
-<p>A RtcommEndpoint Object</p>
+<p>Array of Endpoint Objects</p>
 </div>
 <dl>
 <dt>
 Type
 </dt>
 <dd>
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html">module:rtcomm.RtcommEndpoint</a></span>
-|
-<span class="param-type">RtcommEndpoint</span>
+<span class="param-type">Array</span>
 </dd>
 </dl>
-<h5>Example</h5>
-<pre class="prettyprint"><code>
-var endpointConfig = {
-audio: true,
-video: true,
-data: false,
-};
-rtcommEndpointProvider.createRtcommEndpoint(endpointConfig);
-</code></pre>
 </dd>
 <dt>
-<h4 class="name" id="init"><span class="type-signature"></span>init<span class="signature">(config, <span class="optional">onSuccess</span>, <span class="optional">onFailure</span>, <span class="optional">status</span>)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="getAllQueues"><span class="type-signature"></span>getAllQueues<span class="signature">()</span><span class="type-signature"> &rarr; {object}</span></h4>
 </dt>
 <dd>
 <div class="description">
-<p>init method
-This method is required to be called prior to doing anything else.</p>
+<p>List Available Session Queues</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
+<span>, </span>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2849">lineno 2849</a>
+</li>
+</ul></dd>
+</dl>
+<h5>Returns:</h5>
+<div class="param-desc">
+<p>Object keyed on QueueID. The value is a Queue Object
+that can be used to determine is the queue is active or not.</p>
+</div>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type">object</span>
+</dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="getMqttEndpoint"><span class="type-signature"></span>getMqttEndpoint<span class="signature">()</span><span class="type-signature"> &rarr; {module:rtcomm.MqttEndpoint}</span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Create Mqtt Endpoint</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
+<span>, </span>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2730">lineno 2730</a>
+</li>
+</ul></dd>
+</dl>
+<h5>Returns:</h5>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type">module:rtcomm.MqttEndpoint</span>
+</dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="getRtcommEndpoint"><span class="type-signature"></span>getRtcommEndpoint<span class="signature">(<span class="optional">config</span>)</span><span class="type-signature"> &rarr; {<a href="module-rtcomm.RtcommEndpoint.html">module:rtcomm.RtcommEndpoint</a>}</span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>getRtcommEndpoint
+Factory method that returns a RtcommEndpoint object to be used by a UI component.</p>
+<p> The RtcommEndpoint object provides an interface for the UI Developer to attach Video and Audio input/output.
+Essentially mapping a broadcast stream(a MediaStream that is intended to be sent) to a RTCPeerConnection output
+stream.   When an inbound stream is added to a RTCPeerConnection, then the RtcommEndpoint object also informs the
+RTCPeerConnection where to send that stream in the User Interface.</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -151,215 +235,14 @@ This method is required to be called prior to doing anything else.</p>
 <tr>
 <td class="name"><code>config</code></td>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.EndpointProvider.html#InitOptions">module:rtcomm.EndpointProvider~InitOptions</a></span>
-</td>
-<td class="attributes">
-</td>
-<td class="description last"><p>Configuration object for init</p></td>
-</tr>
-<tr>
-<td class="name"><code>onSuccess</code></td>
-<td class="type">
-<span class="param-type">function</span>
+<span class="param-type">Object</span>
 </td>
 <td class="attributes">
 &lt;optional><br>
 </td>
-<td class="description last"><p>Callback function when init is complete successfully.</p></td>
-</tr>
-<tr>
-<td class="name"><code>onFailure</code></td>
-<td class="type">
-<span class="param-type">function</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="description last"><p>Callback funtion if a failure occurs during init</p></td>
-</tr>
-<tr>
-<td class="name"><code>status</code></td>
-<td class="type">
-<span class="param-type">function</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="description last"><p>Callback function to monitor status of init</p></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js">EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js#L117">lineno 117</a>
-</li>
-</ul></dd>
-</dl>
-<h5>Example</h5>
-<pre class="prettyprint"><code>var endpointProvider = new ibm.rtcomm.RtcommEndpointProvider();
-var endpointProviderConfig = {
-server : 'broker.mqttdashboard.com',
-userid : 'ibmAgent1@mysurance.org',
-connectorTopicName : 'endpointConnector',
-connectorTopicPath : '/rtcomm/',
-port : 8000,
-register: true,
-createEndpoint : true,
-credentials : null
-};
-// Initialize the Service. [Using onSuccess/onFailure callbacks]
-// This initializes the MQTT layer and enables inbound Communication.
-var rtcommEndpoint = null;
-endpointProvider.init(endpointProviderConfig,
-function(object) { //onSuccess
-console.log('init was successful, rtcommEndpoint: ', object);
-rtcommEndpoint = object;
-},
-function(error) { //onFailure
-console.error('init failed: ', error);
-}
-);</code></pre>
-</dd>
-<dt>
-<h4 class="name" id="lookup"><span class="type-signature"></span>lookup<span class="signature">(userid, cbSuccess, cbFailure)</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Query registry for a user</p>
-</div>
-<h5>Parameters:</h5>
+<td class="description last">
+<h6>Properties</h6>
 <table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>userid</code></td>
-<td class="type">
-</td>
-<td class="description last"></td>
-</tr>
-<tr>
-<td class="name"><code>cbSuccess</code></td>
-<td class="type">
-</td>
-<td class="description last"></td>
-</tr>
-<tr>
-<td class="name"><code>cbFailure</code></td>
-<td class="type">
-</td>
-<td class="description last"></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js">EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js#L358">lineno 358</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="register"><span class="type-signature"></span>register<span class="signature">(<span class="optional">onSuccess</span>, <span class="optional">onFailure</span>)</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Register the 'userid' used in <code>init</code> with the
-rtcomm service so it can be looked up and receive
-inbound requests.</p>
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th>Argument</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>onSuccess</code></td>
-<td class="type">
-<span class="param-type">function</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="description last"><p>Called when lookup completes successfully with the returned message about the userid</p></td>
-</tr>
-<tr>
-<td class="name"><code>onFailure</code></td>
-<td class="type">
-<span class="param-type">function</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="description last"><p>Callback executed if lookup fails, argument contains reason.</p></td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js">EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js#L323">lineno 323</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="unregister"><span class="type-signature"></span>unregister<span class="signature">()</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Unregister from the server</p>
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js">EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js#L346">lineno 346</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-</dl>
-<h3 class="subsection-title">Type Definitions</h3>
-<dl>
-<dt>
-<h4 class="name" id="EndpointConfig">EndpointConfig</h4>
-</dt>
-<dd>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">object</span>
-</li>
-</ul>
-<dl class="details">
-<h5 class="subsection-title">Properties:</h5>
-<dl>
-<table class="props">
 <thead>
 <tr>
 <th>Name</th>
@@ -407,50 +290,258 @@ true
 <td class="default">
 true
 </td>
-<td class="description last"><p>Support data in the PeerConnectio - defaults to true</p></td>
-</tr>
-<tr>
-<td class="name"><code>context</code></td>
-<td class="type">
-<span class="param-type">String</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="default">
-'none'
-</td>
-<td class="description last"><p>Context for the Handler. Used in messages and with the server. defaults to 'none'</p></td>
+<td class="description last"><p>Support data in the PeerConnection - defaults to true</p></td>
 </tr>
 </tbody>
-</table></dl>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js">EndpointProvider.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js#L244">lineno 244</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2690">lineno 2690</a>
+</li>
+</ul></dd>
+</dl>
+<h5>Throws:</h5>
+<div class="param-desc">
+Error
+</div>
+<h5>Returns:</h5>
+<div class="param-desc">
+<p>RtcommEndpoint</p>
+</div>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html">module:rtcomm.RtcommEndpoint</a></span>
+</dd>
+</dl>
+<h5>Example</h5>
+<pre class="prettyprint"><code> var endpointProvider = new rtcomm.EndpointProvider();
+var endpointConfig = {
+audio: true,
+video: true,
+data: false,
+autoAnswer: false
+};
+endpointProvider.getRtcommEndpoint(endpointConfig);</code></pre>
+</dd>
+<dt>
+<h4 class="name" id="getUserID"><span class="type-signature"></span>getUserID<span class="signature">()</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Return the userID the EndpointProvider is using</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
+<span>, </span>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2858">lineno 2858</a>
 </li>
 </ul></dd>
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="InitOptions">InitOptions</h4>
+<h4 class="name" id="joinQueue"><span class="type-signature"></span>joinQueue<span class="signature">(queueid)</span><span class="type-signature"> &rarr; {boolean}</span></h4>
 </dt>
 <dd>
 <div class="description">
-<p>EndpointProvider Init config object</p>
+<p>Join a Session Queue</p>
+<p>A Session Queue is a subscription to a Shared Topic.  By joining a queue, it enables
+the all RtcommEndpoints to be 'available' to receive an inbound request from the queue topic.
+Generally, this could be used for an Agent scenario where many endpoints have joined the
+queue, but only 1 endpoint will receive the inbound request.</p>
 </div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">Object</span>
-</li>
-</ul>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>queueid</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>Id of a queue to join.</p></td>
+</tr>
+</tbody>
+</table>
 <dl class="details">
-<h5 class="subsection-title">Properties:</h5>
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
+<span>, </span>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2805">lineno 2805</a>
+</li>
+</ul></dd>
+</dl>
+<h5>Throws:</h5>
 <dl>
-<table class="props">
+<dt>
+<div class="param-desc">
+Unable to find Queue specified
+</div>
+</dt>
+<dt>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type">Error</span>
+</dd>
+</dl>
+</dt>
+</dl>
+<h5>Returns:</h5>
+<div class="param-desc">
+<p>Queue Join successful</p>
+</div>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type">boolean</span>
+</dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="leaveQueue"><span class="type-signature"></span>leaveQueue<span class="signature">(queueid)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Leave a queue</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>queueid</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>Id of a queue to leave.</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
+<span>, </span>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2827">lineno 2827</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="setAppContext"><span class="type-signature"></span>setAppContext<span class="signature">()</span><span class="type-signature"> &rarr; {<a href="module-rtcomm.EndpointProvider.html">module:rtcomm.EndpointProvider</a>}</span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Set the AppContext. </p>
+<p>It is necessary to call setAppContext() prior to getRtcommEndpoint() if
+init() has not been called</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
+<span>, </span>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2753">lineno 2753</a>
+</li>
+</ul></dd>
+</dl>
+<h5>Throws:</h5>
+<dl>
+<dt>
+<div class="param-desc">
+Cannot change appContext once init'd
+</div>
+</dt>
+<dt>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type">Error</span>
+</dd>
+</dl>
+</dt>
+</dl>
+<h5>Returns:</h5>
+<div class="param-desc">
+<p>EndpointProvider object</p>
+</div>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type"><a href="module-rtcomm.EndpointProvider.html">module:rtcomm.EndpointProvider</a></span>
+</dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="start"><span class="type-signature"></span>start<span class="signature">(config, <span class="optional">onSuccess</span>, <span class="optional">onFailure</span>)</span><span class="type-signature"> &rarr; {<a href="module-rtcomm.EndpointProvider.html">module:rtcomm.EndpointProvider</a>}</span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>init method</p>
+<p> This method is required to be called prior to doing anything else.  If init() is called w/ a userid, the
+userid is <em>automatically</em> registered.  If it is called w/out a userid, then the EndpointProvider is
+<em>anonymous</em>.  A userid will be generated for security purposes called 'GUEST-<randomnumber>'.  This is
+necessary to have a localEndpointID that can be used for MQTT security.</randomnumber></p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Argument</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>config</code></td>
+<td class="type">
+<span class="param-type">Object</span>
+</td>
+<td class="attributes">
+</td>
+<td class="description last">
+<h6>Properties</h6>
+<table class="params">
 <thead>
 <tr>
 <th>Name</th>
@@ -473,6 +564,31 @@ true
 <td class="description last"><p>MQTT Server</p></td>
 </tr>
 <tr>
+<td class="name"><code>userid</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="default">
+</td>
+<td class="description last"><p>User ID or Identity</p></td>
+</tr>
+<tr>
+<td class="name"><code>appContext</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="default">
+rtcomm
+</td>
+<td class="description last"><p>App Context for EndpointProvider</p></td>
+</tr>
+<tr>
 <td class="name"><code>port</code></td>
 <td class="type">
 <span class="param-type">string</span>
@@ -486,18 +602,7 @@ true
 <td class="description last"><p>MQTT Server Port</p></td>
 </tr>
 <tr>
-<td class="name"><code>userid</code></td>
-<td class="type">
-<span class="param-type">string</span>
-</td>
-<td class="attributes">
-</td>
-<td class="default">
-</td>
-<td class="description last"><p>User ID or Identity</p></td>
-</tr>
-<tr>
-<td class="name"><code>connectorTopicName</code></td>
+<td class="name"><code>rtcommTopicName</code></td>
 <td class="type">
 <span class="param-type">string</span>
 </td>
@@ -505,12 +610,12 @@ true
 &lt;optional><br>
 </td>
 <td class="default">
-endpointConnection
+management
 </td>
-<td class="description last"><p>connectorTopicName on rtcomm server</p></td>
+<td class="description last"><p>rtcommTopicName on rtcomm server</p></td>
 </tr>
 <tr>
-<td class="name"><code>connectorTopicPath</code></td>
+<td class="name"><code>topicPath</code></td>
 <td class="type">
 <span class="param-type">string</span>
 </td>
@@ -520,20 +625,7 @@ endpointConnection
 <td class="default">
 /rtcomm/
 </td>
-<td class="description last"><p>MQTT Path to prefix connectorTopicName with and register under</p></td>
-</tr>
-<tr>
-<td class="name"><code>register</code></td>
-<td class="type">
-<span class="param-type">boolean</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="default">
-false
-</td>
-<td class="description last"><p>Automatically register</p></td>
+<td class="description last"><p>MQTT Path to prefix rtcommTopicName with and register under</p></td>
 </tr>
 <tr>
 <td class="name"><code>createEndpoint</code></td>
@@ -549,16 +641,94 @@ false
 <td class="description last"><p>Automatically create a <a href="module-rtcomm.RtcommEndpoint.html"><code>RtcommEndpoint</code></a></p></td>
 </tr>
 </tbody>
-</table></dl>
+</table>
+</td>
+</tr>
+<tr>
+<td class="name"><code>onSuccess</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="description last"><p>Callback function when init is complete successfully.</p></td>
+</tr>
+<tr>
+<td class="name"><code>onFailure</code></td>
+<td class="type">
+<span class="param-type">function</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="description last"><p>Callback funtion if a failure occurs during init</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js">EndpointProvider.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js#L71">lineno 71</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2486">lineno 2486</a>
 </li>
 </ul></dd>
 </dl>
+<h5>Returns:</h5>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type"><a href="module-rtcomm.EndpointProvider.html">module:rtcomm.EndpointProvider</a></span>
+</dd>
+</dl>
+<h5>Example</h5>
+<pre class="prettyprint"><code>var endpointProvider = new ibm.rtcomm.RtcommEndpointProvider();
+var endpointProviderConfig = {
+server : 'broker.mqttdashboard.com',
+userid : 'ibmAgent1@mysurance.org',
+topicPath : '/rtcomm/',
+port : 8000,
+createEndpoint : true,
+credentials : null
+};
+// Initialize the Service. [Using onSuccess/onFailure callbacks]
+// This initializes the MQTT layer and enables inbound Communication.
+var rtcommEndpoint = null;
+endpointProvider.init(endpointProviderConfig,
+function(object) { //onSuccess
+console.log('init was successful, rtcommEndpoint: ', object);
+rtcommEndpoint = object;
+},
+function(error) { //onFailure
+console.error('init failed: ', error);
+}
+);</code></pre>
+</dd>
+<dt>
+<h4 class="name" id="updateQueues"><span class="type-signature"></span>updateQueues<span class="signature">()</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>populate the session queues</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
+<span>, </span>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2783">lineno 2783</a>
+</li>
+</ul></dd>
+</dl>
+<h5>Fires:</h5>
+<ul>
+<li><a href="module-rtcomm.EndpointProvider.html#event:queueupdate">module:rtcomm.EndpointProvider#event:queueupdate</a></li>
+</ul>
 </dd>
 </dl>
 <h3 class="subsection-title">Events</h3>
@@ -583,7 +753,7 @@ false
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type">module:rtcomm#RtcommEndpoint</span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html">module:rtcomm.RtcommEndpoint</a></span>
 </td>
 <td class="description last"></td>
 </tr>
@@ -592,9 +762,45 @@ false
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js">EndpointProvider.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/EndpointProvider.js#L61">lineno 61</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2425">lineno 2425</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="event:queueupdate">queueupdate</h4>
+</dt>
+<dd>
+<div class="description">
+<p>The Session Queue was updated from the server</p>
+</div>
+<dl class="details">
+<h5 class="subsection-title">Properties:</h5>
+<dl>
+<table class="props">
+<thead>
+<tr>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="type">
+<span class="param-type">module:rtcomm.Queues</span>
+</td>
+<td class="description last"></td>
+</tr>
+</tbody>
+</table></dl>
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
+<span>, </span>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L2431">lineno 2431</a>
 </li>
 </ul></dd>
 </dl>
