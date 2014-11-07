@@ -4,14 +4,14 @@
 <section>
 <header>
 <h2>
-<span class="ancestors"><a href="module-rtcomm.API.md">rtcomm</a>.</span>
+<span class="ancestors"><a href="module-rtcomm.html">rtcomm</a>.</span>
 EndpointProvider
 </h2>
 <div class="class-description"><p>Provides Services to register a user and create Endpoints (RtcommEndpoints &amp; MqttEndpoints)</p>
 <p></p><p>
 This programming interface lets a JavaScript client application use
-a <a href="module-rtcomm.RtcommEndpoint.API.md"><code>Real Time Communication Endpoint</code></a>
-to implement WebRTC simply. When <a href="module-rtcomm.EndpointProvider.API.md"><code>instantiated</code></a>
+a <a href="module-rtcomm.RtcommEndpoint.html"><code>Real Time Communication Endpoint</code></a>
+to implement WebRTC simply. When <a href="module-rtcomm.EndpointProvider.html"><code>instantiated</code></a>
 &amp; <code>initialized</code> the
 EndpointProvider connects to the defined MQTT Server and subscribes to a unique topic
 that is used to receive inbound communication.</p>
@@ -112,7 +112,7 @@ See the example in <code>EndpointProvider.init()</code></p>
 </dt>
 <dd>
 <div class="description">
-<p>Array of <a href="module-rtcomm.RtcommEndpoint.API.md"><code>RtcommEndpoint</code></a> objects that
+<p>Array of <a href="module-rtcomm.RtcommEndpoint.html"><code>RtcommEndpoint</code></a> objects that
 are associated with this  EndpointProvider</p>
 </div>
 <dl class="details">
@@ -127,7 +127,7 @@ are associated with this  EndpointProvider</p>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
-<p>Array of <a href="module-rtcomm.RtcommEndpoint.API.md"><code>RtcommEndpoint</code></a></p>
+<p>Array of <a href="module-rtcomm.RtcommEndpoint.html"><code>RtcommEndpoint</code></a></p>
 </div>
 <dl>
 <dt>
@@ -245,7 +245,7 @@ Type
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="getRtcommEndpoint"><span class="type-signature"></span>getRtcommEndpoint<span class="signature">(<span class="optional">config</span>)</span><span class="type-signature"> &rarr; {<a href="module-rtcomm.RtcommEndpoint.API.md">module:rtcomm.RtcommEndpoint</a>}</span></h4>
+<h4 class="name" id="getRtcommEndpoint"><span class="type-signature"></span>getRtcommEndpoint<span class="signature">(<span class="optional">config</span>)</span><span class="type-signature"> &rarr; {<a href="module-rtcomm.RtcommEndpoint.html">module:rtcomm.RtcommEndpoint</a>}</span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -345,7 +345,7 @@ Error
 Type
 </dt>
 <dd>
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API.md">module:rtcomm.RtcommEndpoint</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html">module:rtcomm.RtcommEndpoint</a></span>
 </dd>
 </dl>
 <h5>Example</h5>
@@ -502,7 +502,7 @@ Type
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="setAppContext"><span class="type-signature"></span>setAppContext<span class="signature">()</span><span class="type-signature"> &rarr; {<a href="module-rtcomm.EndpointProvider.API.md">module:rtcomm.EndpointProvider</a>}</span></h4>
+<h4 class="name" id="setAppContext"><span class="type-signature"></span>setAppContext<span class="signature">()</span><span class="type-signature"> &rarr; {<a href="module-rtcomm.EndpointProvider.html">module:rtcomm.EndpointProvider</a>}</span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -547,7 +547,7 @@ Type
 Type
 </dt>
 <dd>
-<span class="param-type"><a href="module-rtcomm.EndpointProvider.API.md">module:rtcomm.EndpointProvider</a></span>
+<span class="param-type"><a href="module-rtcomm.EndpointProvider.html">module:rtcomm.EndpointProvider</a></span>
 </dd>
 </dl>
 </dd>
@@ -711,7 +711,7 @@ true
 </td>
 <td class="default">
 </td>
-<td class="description last"><p>Events are defined in <a href="module-rtcomm.RtcommEndpoint.API.md"><code>RtcommEndpoint</code></a></p></td>
+<td class="description last"><p>Events are defined in <a href="module-rtcomm.RtcommEndpoint.html"><code>RtcommEndpoint</code></a></p></td>
 </tr>
 </tbody>
 </table>
@@ -741,7 +741,7 @@ broadcast: { audio: true, video: true},
 });</code></pre>
 </dd>
 <dt>
-<h4 class="name" id="start"><span class="type-signature"></span>start<span class="signature">(config, <span class="optional">onSuccess</span>, <span class="optional">onFailure</span>)</span><span class="type-signature"> &rarr; {<a href="module-rtcomm.EndpointProvider.API.md">module:rtcomm.EndpointProvider</a>}</span></h4>
+<h4 class="name" id="start"><span class="type-signature"></span>start<span class="signature">(config, <span class="optional">onSuccess</span>, <span class="optional">onFailure</span>)</span><span class="type-signature"> &rarr; {<a href="module-rtcomm.EndpointProvider.html">module:rtcomm.EndpointProvider</a>}</span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -868,7 +868,7 @@ management
 <td class="default">
 false
 </td>
-<td class="description last"><p>Automatically create a <a href="module-rtcomm.RtcommEndpoint.API.md"><code>RtcommEndpoint</code></a></p></td>
+<td class="description last"><p>Automatically create a <a href="module-rtcomm.RtcommEndpoint.html"><code>RtcommEndpoint</code></a></p></td>
 </tr>
 </tbody>
 </table>
@@ -912,7 +912,7 @@ false
 Type
 </dt>
 <dd>
-<span class="param-type"><a href="module-rtcomm.EndpointProvider.API.md">module:rtcomm.EndpointProvider</a></span>
+<span class="param-type"><a href="module-rtcomm.EndpointProvider.html">module:rtcomm.EndpointProvider</a></span>
 </dd>
 </dl>
 <h5>Example</h5>
@@ -957,7 +957,7 @@ console.error('init failed: ', error);
 </dl>
 <h5>Fires:</h5>
 <ul>
-<li><a href="module-rtcomm.EndpointProvider.API.md#event:queueupdate">module:rtcomm.EndpointProvider#event:queueupdate</a></li>
+<li><a href="module-rtcomm.EndpointProvider.html#event:queueupdate">module:rtcomm.EndpointProvider#event:queueupdate</a></li>
 </ul>
 </dd>
 </dl>
@@ -983,7 +983,7 @@ console.error('init failed: ', error);
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API.md">module:rtcomm.RtcommEndpoint</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html">module:rtcomm.RtcommEndpoint</a></span>
 </td>
 <td class="description last"></td>
 </tr>
