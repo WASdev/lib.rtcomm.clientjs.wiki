@@ -13,9 +13,9 @@ rtcomm
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js">rtcomm.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-v1.0.0-beta.5/rtcomm.js#L35">lineno 35</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L35">lineno 35</a>
 </li>
 </ul></dd>
 </dl>
