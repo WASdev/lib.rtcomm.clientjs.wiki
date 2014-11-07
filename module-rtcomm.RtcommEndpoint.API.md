@@ -4,7 +4,7 @@
 <section>
 <header>
 <h2>
-<span class="ancestors"><a href="module-rtcomm.html">rtcomm</a>.</span>
+<span class="ancestors"><a href="module-rtcomm.API">rtcomm</a>.</span>
 RtcommEndpoint
 </h2>
 </header>
@@ -15,7 +15,7 @@ RtcommEndpoint
 </dt>
 <dd>
 <div class="description">
-<p>This object can only be created with the <a href="module-rtcomm.EndpointProvider.html#getRtcommEndpoint"><code>getRtcommEndpoint</code></a> function.
+<p>This object can only be created with the <a href="module-rtcomm.EndpointProvider.API#getRtcommEndpoint"><code>getRtcommEndpoint</code></a> function.
 </p><p>
 The RtcommEndpoint object provides an interface for the UI Developer to attach
 Video and Audio input/output.  Essentially mapping a broadcast stream(a MediaStream that
@@ -23,7 +23,7 @@ is intended to be sent) to a RTCPeerConnection output stream.   When an inbound 
 is added to a RTCPeerConnection, then this also informs the RTCPeerConnection
 where to send that stream in the User Interface.
 </p><p>
-See the example under <a href="module-rtcomm.EndpointProvider.html#getRtcommEndpoint"><code>getRtcommEndpoint</code></a></p>
+See the example under <a href="module-rtcomm.EndpointProvider.API#getRtcommEndpoint"><code>getRtcommEndpoint</code></a></p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -39,29 +39,29 @@ See the example under <a href="module-rtcomm.EndpointProvider.html#getRtcommEndp
 </div>
 <h3 class="subsection-title">Extends</h3>
 <ul>
-<li><a href="module-rtcomm.util.RtcommBaseObject.html">module:rtcomm.util.RtcommBaseObject</a></li>
+<li><a href="module-rtcomm.util.RtcommBaseObject.API">module:rtcomm.util.RtcommBaseObject</a></li>
 </ul>
 <h3 class="subsection-title">Classes</h3>
 <dl>
-<dt><a href="module-rtcomm.RtcommEndpoint.Chat.html">Chat</a></dt>
+<dt><a href="module-rtcomm.RtcommEndpoint.Chat.API">Chat</a></dt>
 <dd></dd>
-<dt><a href="module-rtcomm.RtcommEndpoint.WebRTCConnection.html">WebRTCConnection</a></dt>
+<dt><a href="module-rtcomm.RtcommEndpoint.WebRTCConnection.API">WebRTCConnection</a></dt>
 <dd></dd>
 </dl>
 <h3 class="subsection-title">Members</h3>
 <dl>
 <dt>
-<h4 class="name" id="chat"><span class="type-signature">&lt;readonly> </span>chat<span class="type-signature"> :<a href="module-rtcomm.RtcommEndpoint.Chat.html">module:rtcomm.RtcommEndpoint.Chat</a></span></h4>
+<h4 class="name" id="chat"><span class="type-signature">&lt;readonly> </span>chat<span class="type-signature"> :<a href="module-rtcomm.RtcommEndpoint.Chat.API">module:rtcomm.RtcommEndpoint.Chat</a></span></h4>
 </dt>
 <dd>
 <div class="description">
-<p>The attached <a href="module-rtcomm.RtcommEndpoint.Chat.html"><code>module:rtcomm.RtcommEndpoint.Chat</code></a> object
+<p>The attached <a href="module-rtcomm.RtcommEndpoint.Chat.API"><code>module:rtcomm.RtcommEndpoint.Chat</code></a> object
 if enabled null if not enabled</p>
 </div>
 <h5>Type:</h5>
 <ul>
 <li>
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.Chat.html">module:rtcomm.RtcommEndpoint.Chat</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.Chat.API">module:rtcomm.RtcommEndpoint.Chat</a></span>
 </li>
 </ul>
 <dl class="details">
@@ -76,17 +76,17 @@ if enabled null if not enabled</p>
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="webrtc"><span class="type-signature">&lt;readonly> </span>webrtc<span class="type-signature"> :<a href="module-rtcomm.RtcommEndpoint.WebRTCConnection.html">module:rtcomm.RtcommEndpoint.WebRTCConnection</a></span></h4>
+<h4 class="name" id="webrtc"><span class="type-signature">&lt;readonly> </span>webrtc<span class="type-signature"> :<a href="module-rtcomm.RtcommEndpoint.WebRTCConnection.API">module:rtcomm.RtcommEndpoint.WebRTCConnection</a></span></h4>
 </dt>
 <dd>
 <div class="description">
-<p>The attached <a href="module-rtcomm.RtcommEndpoint.WebRTCConnection.html"><code>module:rtcomm.RtcommEndpoint.WebRTCConnection</code></a> object
+<p>The attached <a href="module-rtcomm.RtcommEndpoint.WebRTCConnection.API"><code>module:rtcomm.RtcommEndpoint.WebRTCConnection</code></a> object
 if enabled null if not enabled</p>
 </div>
 <h5>Type:</h5>
 <ul>
 <li>
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.WebRTCConnection.html">module:rtcomm.RtcommEndpoint.WebRTCConnection</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.WebRTCConnection.API">module:rtcomm.RtcommEndpoint.WebRTCConnection</a></span>
 </li>
 </ul>
 <dl class="details">
@@ -109,7 +109,7 @@ if enabled null if not enabled</p>
 <dd>
 <div class="description">
 <p>Accept an inbound request.  This is typically called after a
-<a href="module-rtcomm.RtcommEndpoint.html#event:session:alerting"><code>session:alerting</code></a> event</p>
+<a href="module-rtcomm.RtcommEndpoint.API#event:session:alerting"><code>session:alerting</code></a> event</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -302,7 +302,7 @@ Type
 <dd>
 <div class="description">
 <p>Reject an inbound request.  This is typically called after a
-<a href="module-rtcomm.RtcommEndpoint.html#event:session:alerting"><code>session:alerting</code></a> event</p>
+<a href="module-rtcomm.RtcommEndpoint.API#event:session:alerting"><code>session:alerting</code></a> event</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -481,7 +481,7 @@ Type
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
 </td>
 <td class="description last"></td>
 </tr>
@@ -517,7 +517,7 @@ Type
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
 </td>
 <td class="description last"></td>
 </tr>
@@ -553,7 +553,7 @@ Type
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
 </td>
 <td class="description last"></td>
 </tr>
@@ -589,7 +589,7 @@ Type
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html">module:rtcomm.RtcommEndpoint</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API">module:rtcomm.RtcommEndpoint</a></span>
 </td>
 <td class="description last"></td>
 </tr>
@@ -625,7 +625,7 @@ Type
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
 </td>
 <td class="description last"></td>
 </tr>
@@ -661,7 +661,7 @@ Type
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
 </td>
 <td class="description last"></td>
 </tr>
@@ -698,7 +698,7 @@ Type
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
 </td>
 <td class="description last"></td>
 </tr>
@@ -734,7 +734,7 @@ Type
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
 </td>
 <td class="description last"></td>
 </tr>
@@ -770,7 +770,7 @@ Type
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
 </td>
 <td class="description last"></td>
 </tr>
@@ -806,7 +806,7 @@ Type
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
 </td>
 <td class="description last"></td>
 </tr>
@@ -842,7 +842,7 @@ Type
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
 </td>
 <td class="description last"></td>
 </tr>
@@ -878,7 +878,7 @@ Type
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
 </td>
 <td class="description last"></td>
 </tr>
@@ -914,7 +914,7 @@ Type
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
 </td>
 <td class="description last"></td>
 </tr>
@@ -950,7 +950,7 @@ Type
 <tbody>
 <tr>
 <td class="type">
-<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.html#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.API#Event">module:rtcomm.RtcommEndpoint~Event</a></span>
 </td>
 <td class="description last"></td>
 </tr>

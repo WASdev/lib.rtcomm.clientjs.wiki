@@ -22,9 +22,9 @@ rtcomm
 </div>
 <h3 class="subsection-title">Classes</h3>
 <dl>
-<dt><a href="module-rtcomm.EndpointProvider.html">EndpointProvider</a></dt>
+<dt><a href="module-rtcomm.EndpointProvider.API">EndpointProvider</a></dt>
 <dd></dd>
-<dt><a href="module-rtcomm.RtcommEndpoint.html">RtcommEndpoint</a></dt>
+<dt><a href="module-rtcomm.RtcommEndpoint.API">RtcommEndpoint</a></dt>
 <dd></dd>
 </dl>
 </article>
