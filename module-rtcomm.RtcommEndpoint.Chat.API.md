@@ -4,7 +4,7 @@
 <section>
 <header>
 <h2>
-<span class="ancestors"><a href="module-rtcomm.html">rtcomm</a><a href="module-rtcomm.RtcommEndpoint.html">.RtcommEndpoint</a>.</span>
+<span class="ancestors"><a href="module-rtcomm.API.md">rtcomm</a><a href="module-rtcomm.RtcommEndpoint.API.md">.RtcommEndpoint</a>.</span>
 Chat
 </h2>
 </header>
@@ -31,7 +31,7 @@ Chat
 </div>
 <h3 class="subsection-title">Extends</h3>
 <ul>
-<li><a href="module-rtcomm.util.RtcommBaseObject.html">module:rtcomm.util.RtcommBaseObject</a></li>
+<li><a href="module-rtcomm.util.RtcommBaseObject.API.md">module:rtcomm.util.RtcommBaseObject</a></li>
 </ul>
 <h3 class="subsection-title">Methods</h3>
 <dl>
