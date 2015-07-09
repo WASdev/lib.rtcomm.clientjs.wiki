@@ -1,7 +1,5 @@
 #### Liberty
-- [[October/November Beta|wlp-2014.10.0.0]]
-- [[September/October Beta|wlp-2014.9.0.0]]
-- [[August/September Beta|wlp-2014.8.0.0]]
+- [[July/August Beta|wlp-2015.7.0.0]]
 
 
 <!-- START wicked generated API -- please keep comment here to allow auto update -->
