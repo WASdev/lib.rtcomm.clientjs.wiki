@@ -13,18 +13,26 @@ rtcomm
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm.js">rtcomm.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L35">lineno 35</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm.js#L33">lineno 33</a>
 </li>
 </ul></dd>
 </dl>
 </div>
+<h3 class="subsection-title">Requires</h3>
+<ul>
+<li><code>mqttws31.js</code></li>
+</ul>
 <h3 class="subsection-title">Classes</h3>
 <dl>
-<dt><a href="module-rtcomm.EndpointProvider.API">EndpointProvider</a></dt>
+<dt><a href="module-rtcomm.EndpointProvider.html">EndpointProvider</a></dt>
 <dd></dd>
-<dt><a href="module-rtcomm.RtcommEndpoint.API">RtcommEndpoint</a></dt>
+<dt><a href="module-rtcomm.MqttEndpoint.html">MqttEndpoint</a></dt>
+<dd></dd>
+<dt><a href="module-rtcomm.PresenceMonitor.html">PresenceMonitor</a></dt>
+<dd></dd>
+<dt><a href="module-rtcomm.RtcommEndpoint.html">RtcommEndpoint</a></dt>
 <dd></dd>
 </dl>
 </article>

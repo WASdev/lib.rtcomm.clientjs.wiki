@@ -20,9 +20,9 @@ RtcommBaseObject
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js">rtcomm/util.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L304">lineno 304</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js#L319">lineno 319</a>
 </li>
 </ul></dd>
 </dl>
@@ -30,6 +30,24 @@ RtcommBaseObject
 </div>
 <h3 class="subsection-title">Methods</h3>
 <dl>
+<dt>
+<h4 class="name" id="bubble"><span class="type-signature">&lt;static> </span>bubble<span class="signature">()</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>attach a callback to ALL events</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js">rtcomm/util.js</a>
+<span>, </span>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js#L410">lineno 410</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
 <dt>
 <h4 class="name" id="emit"><span class="type-signature">&lt;static> </span>emit<span class="signature">()</span><span class="type-signature"></span></h4>
 </dt>
@@ -41,9 +59,9 @@ RtcommBaseObject
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js">rtcomm/util.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L371">lineno 371</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js#L427">lineno 427</a>
 </li>
 </ul></dd>
 </dl>
@@ -59,9 +77,9 @@ RtcommBaseObject
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js">rtcomm/util.js</a>
 <span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L359">lineno 359</a>
+<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js#L383">lineno 383</a>
 </li>
 </ul></dd>
 </dl>
