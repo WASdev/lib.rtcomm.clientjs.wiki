@@ -1,3 +1,44 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Class: EndpointProvider](#class-endpointprovider)
+  - [
+rtcomm.
+EndpointProvider
+](#rtcomm
+endpointprovider)
+      - [new EndpointProvider()](#new-endpointprovider)
+    - [Requires](#requires)
+    - [Members](#members)
+      - [ready](#ready)
+    - [Methods](#methods)
+      - [currentState()](#currentstate)
+      - [destroy()](#destroy)
+      - [endpoints() → {Array}](#endpoints-→-array)
+      - [getAllQueues() → {object}](#getallqueues-→-object)
+      - [getEndpointConnection()](#getendpointconnection)
+      - [getLogLevel() → {string}](#getloglevel-→-string)
+      - [getMqttEndpoint() → {module:rtcomm.MqttEndpoint}](#getmqttendpoint-→-modulertcommmqttendpoint)
+      - [getPresenceMonitor() → {module:rtcomm.PresenceMonitor}](#getpresencemonitor-→-modulertcommpresencemonitor)
+      - [getRtcommEndpoint(config) → {module:rtcomm.RtcommEndpoint}](#getrtcommendpointconfig-→-modulertcommrtcommendpoint)
+      - [getUserID()](#getuserid)
+      - [init(config, onSuccess, onFailure) → {module:rtcomm.EndpointProvider}](#initconfig-onsuccess-onfailure-→-modulertcommendpointprovider)
+      - [joinQueue(queueid) → {boolean}](#joinqueuequeueid-→-boolean)
+      - [leaveAllQueues()](#leaveallqueues)
+      - [leaveQueue(queueid)](#leavequeuequeueid)
+      - [publishPresence(presenceConfig)](#publishpresencepresenceconfig)
+      - [setAppContext() → {module:rtcomm.EndpointProvider}](#setappcontext-→-modulertcommendpointprovider)
+      - [setLogLevel(INFO,)](#setloglevelinfo)
+      - [setRtcommEndpointConfig(config)](#setrtcommendpointconfigconfig)
+      - [updateQueues()](#updatequeues)
+    - [Events](#events)
+      - [newendpoint](#newendpoint)
+      - [queueupdate](#queueupdate)
+      - [reset](#reset)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
 <h1 class="page-title">Class: EndpointProvider</h1>
@@ -27,13 +68,9 @@ See the example in <a href="module-rtcomm.EndpointProvider.html#init"><code>Endp
 <dd>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L298">lineno 298</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line298">line 298</a>
+</li></ul></dd>
 </dl>
 </dd>
 </div>
@@ -52,13 +89,9 @@ See the example in <a href="module-rtcomm.EndpointProvider.html#init"><code>Endp
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L334">lineno 334</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line334">line 334</a>
+</li></ul></dd>
 </dl>
 </dd>
 </dl>
@@ -74,13 +107,9 @@ See the example in <a href="module-rtcomm.EndpointProvider.html#init"><code>Endp
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L997">lineno 997</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line997">line 997</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -92,13 +121,9 @@ See the example in <a href="module-rtcomm.EndpointProvider.html#init"><code>Endp
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L789">lineno 789</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line789">line 789</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -111,13 +136,9 @@ are associated with this  EndpointProvider</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L991">lineno 991</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line991">line 991</a>
+</li></ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -141,13 +162,9 @@ Type
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L956">lineno 956</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line956">line 956</a>
+</li></ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -172,13 +189,9 @@ Type
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L971">lineno 971</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line971">line 971</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -190,13 +203,9 @@ Type
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L985">lineno 985</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line985">line 985</a>
+</li></ul></dd>
 </dl>
 <h5>Returns:</h5>
 <div class="param-desc">
@@ -220,13 +229,9 @@ Type
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L768">lineno 768</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line768">line 768</a>
+</li></ul></dd>
 </dl>
 <h5>Returns:</h5>
 <dl>
@@ -248,13 +253,9 @@ Type
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L779">lineno 779</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line779">line 779</a>
+</li></ul></dd>
 </dl>
 <h5>Returns:</h5>
 <dl>
@@ -305,13 +306,9 @@ RTCPeerConnection where to send that stream in the User Interface.
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L688">lineno 688</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line688">line 688</a>
+</li></ul></dd>
 </dl>
 <h5>Throws:</h5>
 <div class="param-desc">
@@ -346,13 +343,9 @@ endpointProvider.getRtcommEndpoint(endpointConfig);</code></pre>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L967">lineno 967</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line967">line 967</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -526,13 +519,9 @@ false
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L407">lineno 407</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line407">line 407</a>
+</li></ul></dd>
 </dl>
 <h5>Returns:</h5>
 <dl>
@@ -599,13 +588,9 @@ queue, but only 1 endpoint will receive the inbound request.<br></p>
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L901">lineno 901</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line901">line 901</a>
+</li></ul></dd>
 </dl>
 <h5>Throws:</h5>
 <dl>
@@ -647,13 +632,9 @@ Type
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L943">lineno 943</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line943">line 943</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -684,13 +665,9 @@ Type
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L923">lineno 923</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line923">line 923</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -755,13 +732,9 @@ Type
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L856">lineno 856</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line856">line 856</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -775,13 +748,9 @@ init() has not been called</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L814">lineno 814</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line814">line 814</a>
+</li></ul></dd>
 </dl>
 <h5>Throws:</h5>
 <dl>
@@ -842,13 +811,9 @@ Type
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L979">lineno 979</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line979">line 979</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -909,13 +874,9 @@ configuration all RtcommEndpoints will use, including the same event handlers.  
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L662">lineno 662</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line662">line 662</a>
+</li></ul></dd>
 </dl>
 <h5>Example</h5>
 <pre class="prettyprint"><code>endpointProvider.setRtcommEndpointConfig({
@@ -944,13 +905,9 @@ iceServers: ["stun:stun1.l.google.com:19302", "stun:stun2.l.google.com:19302"],
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L878">lineno 878</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line878">line 878</a>
+</li></ul></dd>
 </dl>
 <h5>Fires:</h5>
 <ul>
@@ -987,13 +944,9 @@ iceServers: ["stun:stun1.l.google.com:19302", "stun:stun2.l.google.com:19302"],
 </tbody>
 </table></dl>
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L337">lineno 337</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line337">line 337</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -1023,13 +976,9 @@ iceServers: ["stun:stun1.l.google.com:19302", "stun:stun2.l.google.com:19302"],
 </tbody>
 </table></dl>
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L343">lineno 343</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line343">line 343</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -1060,13 +1009,9 @@ The event has a 'reason' property indicating why the EndpointProvider was reset.
 </tbody>
 </table></dl>
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js">rtcomm/EndpointProvider.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/EndpointProvider.js#L350">lineno 350</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line350">line 350</a>
+</li></ul></dd>
 </dl>
 </dd>
 </dl>

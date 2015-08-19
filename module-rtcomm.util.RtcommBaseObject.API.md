@@ -1,3 +1,19 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Class: RtcommBaseObject](#class-rtcommbaseobject)
+  - [
+RtcommBaseObject
+](#rtcommbaseobject)
+      - [new RtcommBaseObject()](#new-rtcommbaseobject)
+    - [Methods](#methods)
+      - [<static> bubble()](#static-bubble)
+      - [<static> emit()](#static-emit)
+      - [<static> on()](#static-on)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
 <h1 class="page-title">Class: RtcommBaseObject</h1>
@@ -18,13 +34,9 @@ RtcommBaseObject
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js">rtcomm/util.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js#L319">lineno 319</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="util.js.html">rtcomm/util.js</a>, <a href="util.js.html#line319">line 319</a>
+</li></ul></dd>
 </dl>
 </dd>
 </div>
@@ -39,13 +51,9 @@ RtcommBaseObject
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js">rtcomm/util.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js#L410">lineno 410</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="util.js.html">rtcomm/util.js</a>, <a href="util.js.html#line410">line 410</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -57,13 +65,9 @@ RtcommBaseObject
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js">rtcomm/util.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js#L427">lineno 427</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="util.js.html">rtcomm/util.js</a>, <a href="util.js.html#line427">line 427</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -75,13 +79,9 @@ RtcommBaseObject
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js">rtcomm/util.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/develop/rtcomm/util.js#L383">lineno 383</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="util.js.html">rtcomm/util.js</a>, <a href="util.js.html#line383">line 383</a>
+</li></ul></dd>
 </dl>
 </dd>
 </dl>
