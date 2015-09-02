@@ -1,10 +1,31 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Class: Chat](#class-chat)
+  - [
+rtcomm.RtcommEndpoint.
+Chat
+](#rtcommrtcommendpoint
+chat)
+      - [new Chat()](#new-chat)
+    - [Extends](#extends)
+    - [Methods](#methods)
+      - [accept()](#accept)
+      - [disable()](#disable)
+      - [enable(message)](#enablemessage)
+      - [reject()](#reject)
+      - [send(message)](#sendmessage)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
 <h1 class="page-title">Class: Chat</h1>
 <section>
 <header>
 <h2>
-<span class="ancestors"><a href="module-rtcomm.API">rtcomm</a><a href="module-rtcomm.RtcommEndpoint.API">.RtcommEndpoint</a>.</span>
+<span class="ancestors"><a href="module-rtcomm.html">rtcomm</a><a href="module-rtcomm.RtcommEndpoint.html">.RtcommEndpoint</a>.</span>
 Chat
 </h2>
 </header>
@@ -19,19 +40,15 @@ Chat
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L3623">lineno 3623</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line75">line 75</a>
+</li></ul></dd>
 </dl>
 </dd>
 </div>
 <h3 class="subsection-title">Extends</h3>
 <ul>
-<li><a href="module-rtcomm.util.RtcommBaseObject.API">module:rtcomm.util.RtcommBaseObject</a></li>
+<li><a href="module-rtcomm.util.RtcommBaseObject.html">module:rtcomm.util.RtcommBaseObject</a></li>
 </ul>
 <h3 class="subsection-title">Methods</h3>
 <dl>
@@ -44,13 +61,9 @@ Chat
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L3661">lineno 3661</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line154">line 154</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -62,13 +75,9 @@ Chat
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L3675">lineno 3675</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line172">line 172</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -100,13 +109,9 @@ enables chat for subsequent RtcommEndpoint.connect();</p>
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L3648">lineno 3648</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line107">line 107</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -118,13 +123,9 @@ enables chat for subsequent RtcommEndpoint.connect();</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L3669">lineno 3669</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line166">line 166</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -155,13 +156,9 @@ enables chat for subsequent RtcommEndpoint.connect();</p>
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L3688">lineno 3688</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line188">line 188</a>
+</li></ul></dd>
 </dl>
 </dd>
 </dl>

@@ -1,10 +1,41 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Class: WebRTCConnection](#class-webrtcconnection)
+  - [
+rtcomm.RtcommEndpoint.
+WebRTCConnection
+](#rtcommrtcommendpoint
+webrtcconnection)
+      - [new WebRTCConnection()](#new-webrtcconnection)
+    - [Extends](#extends)
+    - [Methods](#methods)
+      - [accept(callback)](#acceptcallback)
+      - [disable()](#disable)
+      - [enabled() → {boolean}](#enabled-→-boolean)
+      - [enableLocalAV(options, callback)](#enablelocalavoptions-callback)
+      - [getState()](#getstate)
+      - [mute(audio or video)](#muteaudio-or-video)
+      - [reject()](#reject)
+      - [setBroadcast(broadcast)](#setbroadcastbroadcast)
+      - [setLocalMedia(config, callback)](#setlocalmediaconfig-callback)
+      - [setMediaIn(value)](#setmediainvalue)
+      - [setMediaOut(value)](#setmediaoutvalue)
+      - [unmute(audio or video)](#unmuteaudio-or-video)
+    - [Type Definitions](#type-definitions)
+      - [callback(success, message)](#callbacksuccess-message)
+      - [webrtcConfig](#webrtcconfig)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
 <h1 class="page-title">Class: WebRTCConnection</h1>
 <section>
 <header>
 <h2>
-<span class="ancestors"><a href="module-rtcomm.API">rtcomm</a><a href="module-rtcomm.RtcommEndpoint.API">.RtcommEndpoint</a>.</span>
+<span class="ancestors"><a href="module-rtcomm.html">rtcomm</a><a href="module-rtcomm.RtcommEndpoint.html">.RtcommEndpoint</a>.</span>
 WebRTCConnection
 </h2>
 </header>
@@ -20,38 +51,49 @@ an RTCPeerConnection and a SigSession</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L4313">lineno 4313</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line3340">line 3340</a>
+</li></ul></dd>
 </dl>
 </dd>
 </div>
 <h3 class="subsection-title">Extends</h3>
 <ul>
-<li><a href="module-rtcomm.util.RtcommBaseObject.API">module:rtcomm.util.RtcommBaseObject</a></li>
+<li><a href="module-rtcomm.util.RtcommBaseObject.html">module:rtcomm.util.RtcommBaseObject</a></li>
 </ul>
 <h3 class="subsection-title">Methods</h3>
 <dl>
 <dt>
-<h4 class="name" id="accept"><span class="type-signature"></span>accept<span class="signature">()</span><span class="type-signature"></span></h4>
+<h4 class="name" id="accept"><span class="type-signature"></span>accept<span class="signature">(callback)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
 <p>Accept an inbound connection</p>
 </div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>callback</code></td>
+<td class="type">
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.WebRTCConnection.html#callback">module:rtcomm.RtcommEndpoint.WebRTCConnection~callback</a></span>
+</td>
+<td class="description last"><p>The callback when accept is complete.</p></td>
+</tr>
+</tbody>
+</table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L4536">lineno 4536</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line3646">line 3646</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -64,25 +106,122 @@ Disconnect and reset</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L4448">lineno 4448</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line3522">line 3522</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="enable"><span class="type-signature"></span>enable<span class="signature">(<span class="optional">config</span>)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="enabled"><span class="type-signature"></span>enabled<span class="signature">()</span><span class="type-signature"> &rarr; {boolean}</span></h4>
 </dt>
 <dd>
 <div class="description">
-<p>enable webrtc</p>
-<p>
-When enable() is called, if we are connected we will initiate a webrtc connection (generate offer)
-Otherwise, call enable() prior to connect and when connect occurs it will do what is enabled...
-</p>
+<p>WebRTCConnection is enabled</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line3534">line 3534</a>
+</li></ul></dd>
+</dl>
+<h5>Returns:</h5>
+<dl>
+<dt>
+Type
+</dt>
+<dd>
+<span class="param-type">boolean</span>
+</dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="enableLocalAV"><span class="type-signature"></span>enableLocalAV<span class="signature">(options, callback)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Enable Local Audio/Video and attach it to the connection</p>
+<p>Generally called through setLocalMedia({enable:true})</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>options</code></td>
+<td class="type">
+<span class="param-type">object</span>
+</td>
+<td class="description last">
+<h6>Properties</h6>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>audio</code></td>
+<td class="type">
+<span class="param-type">boolean</span>
+</td>
+<td class="description last"></td>
+</tr>
+<tr>
+<td class="name"><code>video</code></td>
+<td class="type">
+<span class="param-type">boolean</span>
+</td>
+<td class="description last"></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="name"><code>callback</code></td>
+<td class="type">
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.WebRTCConnection.html#callback">module:rtcomm.RtcommEndpoint.WebRTCConnection~callback</a></span>
+</td>
+<td class="description last"><p>The callback when function is complete.</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line4160">line 4160</a>
+</li></ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="getState"><span class="type-signature"></span>getState<span class="signature">()</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>State of the WebRTC, matches an event</p>
+</div>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line3688">line 3688</a>
+</li></ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="mute"><span class="type-signature"></span>mute<span class="signature">(<span class="optional">audio or video</span>)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Mute a broadcast  (audio or video or both)</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -96,231 +235,22 @@ Otherwise, call enable() prior to connect and when connect occurs it will do wha
 </thead>
 <tbody>
 <tr>
-<td class="name"><code>config</code></td>
+<td class="name"><code>audio or video</code></td>
 <td class="type">
-<span class="param-type">object</span>
+<span class="param-type">String</span>
 </td>
 <td class="attributes">
 &lt;optional><br>
 </td>
-<td class="description last">
-<h6>Properties</h6>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th>Argument</th>
-<th>Default</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>mediaIn</code></td>
-<td class="type">
-<span class="param-type">object</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="default">
-</td>
-<td class="description last"><p>UI component to attach inbound media stream</p></td>
-</tr>
-<tr>
-<td class="name"><code>mediaOut</code></td>
-<td class="type">
-<span class="param-type">object</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="default">
-</td>
-<td class="description last"><p>UI Component to attach outbound media stream</p></td>
-</tr>
-<tr>
-<td class="name"><code>broadcast</code></td>
-<td class="type">
-<span class="param-type">object</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="default">
-</td>
-<td class="description last">
-<h6>Properties</h6>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th>Argument</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>audio</code></td>
-<td class="type">
-<span class="param-type">boolean</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="description last"><p>Broadcast Audio</p></td>
-</tr>
-<tr>
-<td class="name"><code>video</code></td>
-<td class="type">
-<span class="param-type">boolean</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="description last"><p>Broadcast Video</p></td>
-</tr>
-</tbody>
-</table>
-</td>
-</tr>
-<tr>
-<td class="name"><code>RTCOfferConstraints</code></td>
-<td class="type">
-<span class="param-type">object</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="default">
-</td>
-<td class="description last"><p>RTCPeerConnection specific config <a href="http://w3c.github.io/webrtc-pc/">http://w3c.github.io/webrtc-pc/</a></p></td>
-</tr>
-<tr>
-<td class="name"><code>RTCConfiguration</code></td>
-<td class="type">
-<span class="param-type">object</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="default">
-</td>
-<td class="description last"><p>RTCPeerConnection specific <a href="http://w3c.github.io/webrtc-pc/">http://w3c.github.io/webrtc-pc/</a></p>
-<h6>Properties</h6>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th>Argument</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>peerIdentity</code></td>
-<td class="type">
-<span class="param-type">object</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="description last"></td>
-</tr>
-</tbody>
-</table>
-</td>
-</tr>
-<tr>
-<td class="name"><code>lazyAV</code></td>
-<td class="type">
-<span class="param-type">boolean</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="default">
-true
-</td>
-<td class="description last"><p>Enable AV lazily [upon connect/accept] rather than during
-right away</p></td>
-</tr>
-<tr>
-<td class="name"><code>connect</code></td>
-<td class="type">
-<span class="param-type">boolean</span>
-</td>
-<td class="attributes">
-&lt;optional><br>
-</td>
-<td class="default">
-true
-</td>
-<td class="description last"><p>Internal, do not use.</p></td>
-</tr>
-</tbody>
-</table>
-</td>
+<td class="description last"><p>By default, this will mute both audio and video if passed with no parameters.</p></td>
 </tr>
 </tbody>
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L4385">lineno 4385</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="enabled"><span class="type-signature"></span>enabled<span class="signature">()</span><span class="type-signature"> &rarr; {boolean}</span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>WebRTCConnection is enabled</p>
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L4461">lineno 4461</a>
-</li>
-</ul></dd>
-</dl>
-<h5>Returns:</h5>
-<dl>
-<dt>
-Type
-</dt>
-<dd>
-<span class="param-type">boolean</span>
-</dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="getState"><span class="type-signature"></span>getState<span class="signature">()</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>State of the WebRTC, matches an event</p>
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L4562">lineno 4562</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line3737">line 3737</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -332,13 +262,9 @@ Type
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L4558">lineno 4558</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line3684">line 3684</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -396,17 +322,13 @@ Type
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L4588">lineno 4588</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line3714">line 3714</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="setLocalMedia"><span class="type-signature"></span>setLocalMedia<span class="signature">(<span class="optional">config</span>, <span class="optional">callback</span>)</span><span class="type-signature"></span></h4>
+<h4 class="name" id="setLocalMedia"><span class="type-signature"></span>setLocalMedia<span class="signature">(<span class="optional">config</span>, callback)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -504,24 +426,19 @@ Type
 <tr>
 <td class="name"><code>callback</code></td>
 <td class="type">
-<span class="param-type">function</span>
+<span class="param-type"><a href="module-rtcomm.RtcommEndpoint.WebRTCConnection.html#callback">module:rtcomm.RtcommEndpoint.WebRTCConnection~callback</a></span>
 </td>
 <td class="attributes">
-&lt;optional><br>
 </td>
-<td class="description last"><p>callback called if getUserMedia enabled.</p></td>
+<td class="description last"><p>The callback when setLocalMedia is complete.</p></td>
 </tr>
 </tbody>
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L4839">lineno 4839</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line4118">line 4118</a>
+</li></ul></dd>
 </dl>
 </dd>
 <dt>
@@ -552,13 +469,9 @@ Type
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L4622">lineno 4622</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line3823">line 3823</a>
+</li></ul></dd>
 </dl>
 <h5>Throws:</h5>
 <div class="param-desc">
@@ -593,39 +506,297 @@ Error Object does not have a src attribute
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L4642">lineno 4642</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line3847">line 3847</a>
+</li></ul></dd>
 </dl>
 <h5>Throws:</h5>
 <div class="param-desc">
 Error Object does not have a src attribute
 </div>
 </dd>
+<dt>
+<h4 class="name" id="unmute"><span class="type-signature"></span>unmute<span class="signature">(<span class="optional">audio or video</span>)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>UnMute a broadcast  (audio or video or both)</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Argument</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>audio or video</code></td>
+<td class="type">
+<span class="param-type">String</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="description last"><p>By default, this will Unmute both audio and video if passed with no parameters.</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line3770">line 3770</a>
+</li></ul></dd>
+</dl>
+</dd>
 </dl>
 <h3 class="subsection-title">Type Definitions</h3>
 <dl>
 <dt>
-<h4 class="name" id="enableLocalAV">enableLocalAV</h4>
+<h4 class="name" id="callback"><span class="type-signature"></span>callback<span class="signature">(success, message)</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
-<p>Enable Local Audio/Video and attach it to the connection</p>
-<p>Generally called through setLocalMedia({enable:true})</p>
+<p>This callback is displayed as a global member.</p>
 </div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>success</code></td>
+<td class="type">
+<span class="param-type">boolean</span>
+|
+<span class="param-type">MediaStream</span>
+</td>
+<td class="description last"><p>True or a MediaStream if successful</p></td>
+</tr>
+<tr>
+<td class="name"><code>message</code></td>
+<td class="type">
+<span class="param-type">string</span>
+</td>
+<td class="description last"><p>Empty if success evaluates to true, otherwise failure reason.</p></td>
+</tr>
+</tbody>
+</table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line3443">line 3443</a>
+</li></ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="webrtcConfig">webrtcConfig</h4>
+</dt>
+<dd>
+<h5>Type:</h5>
+<ul>
 <li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L4880">lineno 4880</a>
+<span class="param-type">object</span>
 </li>
-</ul></dd>
+</ul>
+<dl class="details">
+<h5 class="subsection-title">Properties:</h5>
+<dl>
+<table class="props">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Argument</th>
+<th>Default</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>mediaIn</code></td>
+<td class="type">
+<span class="param-type">object</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="default">
+</td>
+<td class="description last"><p>UI component to attach inbound media stream</p></td>
+</tr>
+<tr>
+<td class="name"><code>mediaOut</code></td>
+<td class="type">
+<span class="param-type">object</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="default">
+</td>
+<td class="description last"><p>UI Component to attach outbound media stream</p></td>
+</tr>
+<tr>
+<td class="name"><code>broadcast</code></td>
+<td class="type">
+<span class="param-type">object</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="default">
+</td>
+<td class="description last">
+<h6>Properties</h6>
+<table class="props">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Argument</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>audio</code></td>
+<td class="type">
+<span class="param-type">boolean</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="description last"><p>Broadcast Audio</p></td>
+</tr>
+<tr>
+<td class="name"><code>video</code></td>
+<td class="type">
+<span class="param-type">boolean</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="description last"><p>Broadcast Video</p></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="name"><code>RTCOfferConstraints</code></td>
+<td class="type">
+<span class="param-type">object</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="default">
+</td>
+<td class="description last"><p>RTCPeerConnection specific config <a href="http://w3c.github.io/webrtc-pc/">http://w3c.github.io/webrtc-pc/</a></p></td>
+</tr>
+<tr>
+<td class="name"><code>RTCConfiguration</code></td>
+<td class="type">
+<span class="param-type">object</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="default">
+</td>
+<td class="description last"><p>RTCPeerConnection specific <a href="http://w3c.github.io/webrtc-pc/">http://w3c.github.io/webrtc-pc/</a></p>
+<h6>Properties</h6>
+<table class="props">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Argument</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>peerIdentity</code></td>
+<td class="type">
+<span class="param-type">object</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="description last"></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td class="name"><code>trickleICE</code></td>
+<td class="type">
+<span class="param-type">boolean</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="default">
+true
+</td>
+<td class="description last"><p>Enable/disable ice trickling</p></td>
+</tr>
+<tr>
+<td class="name"><code>iceServers</code></td>
+<td class="type">
+<span class="param-type">Array</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="default">
+</td>
+<td class="description last"><p>Array of strings that represent ICE Servers.</p></td>
+</tr>
+<tr>
+<td class="name"><code>lazyAV</code></td>
+<td class="type">
+<span class="param-type">boolean</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="default">
+true
+</td>
+<td class="description last"><p>Enable AV lazily [upon connect/accept] rather than during
+right away</p></td>
+</tr>
+<tr>
+<td class="name"><code>connect</code></td>
+<td class="type">
+<span class="param-type">boolean</span>
+</td>
+<td class="attributes">
+&lt;optional><br>
+</td>
+<td class="default">
+true
+</td>
+<td class="description last"><p>Internal, do not use.</p></td>
+</tr>
+</tbody>
+</table></dl>
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="EndpointProvider.js.html">rtcomm/EndpointProvider.js</a>, <a href="EndpointProvider.js.html#line3347">line 3347</a>
+</li></ul></dd>
 </dl>
 </dd>
 </dl>

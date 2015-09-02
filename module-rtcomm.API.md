@@ -1,3 +1,16 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Module: rtcomm](#module-rtcomm)
+  - [
+rtcomm
+](#rtcomm)
+    - [Requires](#requires)
+    - [Classes](#classes)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
 <h1 class="page-title">Module: rtcomm</h1>
@@ -11,20 +24,24 @@ rtcomm
 <div class="container-overview">
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js">rtcomm.js</a>
-<span>, </span>
-<a href="https://github.com/WASdev/lib.rtcomm.clientjs/blob/release-beta.7/rtcomm.js#L35">lineno 35</a>
-</li>
-</ul></dd>
+<dd class="tag-source"><ul class="dummy"><li>
+<a href="rtcomm.js.html">rtcomm.js</a>, <a href="rtcomm.js.html#line33">line 33</a>
+</li></ul></dd>
 </dl>
 </div>
+<h3 class="subsection-title">Requires</h3>
+<ul>
+<li><code>mqttws31.js</code></li>
+</ul>
 <h3 class="subsection-title">Classes</h3>
 <dl>
-<dt><a href="module-rtcomm.EndpointProvider.API">EndpointProvider</a></dt>
+<dt><a href="module-rtcomm.EndpointProvider.html">EndpointProvider</a></dt>
 <dd></dd>
-<dt><a href="module-rtcomm.RtcommEndpoint.API">RtcommEndpoint</a></dt>
+<dt><a href="module-rtcomm.MqttEndpoint.html">MqttEndpoint</a></dt>
+<dd></dd>
+<dt><a href="module-rtcomm.PresenceMonitor.html">PresenceMonitor</a></dt>
+<dd></dd>
+<dt><a href="module-rtcomm.RtcommEndpoint.html">RtcommEndpoint</a></dt>
 <dd></dd>
 </dl>
 </article>
